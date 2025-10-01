@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Q&A - BlogMaster</title>
+    <meta name="description" content="Get answers to your blogging questions from our community of experts and fellow creators.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <h1><a href="index.html">BlogMaster</a></h1>
+                </div>
+                
+                <nav class="nav">
+                    <button class="nav-toggle" aria-label="Toggle navigation">
+                        <span class="hamburger"></span>
+                    </button>
+                    <ul class="nav-menu">
+                        <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                        <li><a href="categories.html"><i class="fas fa-tags"></i> Categories</a></li>
+                        <li><a href="questions.html" class="active"><i class="fas fa-comments"></i> Community</a></li>
+                        <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+                        
+                        <!-- Search -->
+                        <li class="nav-search">
+                            <div class="search-container">
+                                <input type="text" id="search-input" placeholder="Search posts...">
+                                <button id="search-btn"><i class="fas fa-search"></i></button>
+                            </div>
+                        </li>
+                    
+                        
+                        
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="page-hero-content">
+                <h1>Community Q&A</h1>
+                <p>Get answers to your blogging questions from our community of 10,000+ creators and experts.</p>
+                <div class="breadcrumb">
+                    <a href="index.html">Home</a> / <span>Community</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Stats -->
+    <section class="community-stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-content">
+                        <span class="stat-number">10,247</span>
+                        <span class="stat-label">Community Members</span>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-question-circle"></i>
+                    </div>
+                    <div class="stat-content">
+                        <span class="stat-number">2,843</span>
+                        <span class="stat-label">Questions Asked</span>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <div class="stat-content">
+                        <span class="stat-number">8,916</span>
+                        <span class="stat-label">Answers Given</span>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <div class="stat-content">
+                        <span class="stat-number">94%</span>
+                        <span class="stat-label">Questions Answered</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="container">
+            <div class="community-layout">
+                <!-- Sidebar -->
+                <aside class="community-sidebar">
+                    <div class="sidebar-widget">
+                        <h3>Ask a Question</h3>
+                        <p>Stuck on something? Our community is here to help!</p>
+                        <button class="btn btn-primary btn-block" id="askQuestionBtn">
+                            <i class="fas fa-plus"></i> Ask Question
+                        </button>
+                    </div>
+                    
+                    <div class="sidebar-widget">
+                        <h3>Categories</h3>
+                        <ul class="category-list">
+                            <li><a href="questions.html" class="active">All Questions</a></li>
+                            <li><a href="index.html?category=seo"><i class="fas fa-chart-line"></i> SEO & Traffic</a></li>
+                            <li><a href="index.html?category=monetization"><i class="fas fa-dollar-sign"></i> Monetization</a></li>
+                            <li><a href="index.html?category=content"><i class="fas fa-pen-fancy"></i> Content Writing</a></li>
+                            <li><a href="index.html?category=ai"><i class="fas fa-robot"></i> AI Tools</a></li>
+                            <li><a href="index.html?category=technical"><i class="fas fa-cogs"></i> Technical</a></li>
+                            <li><a href="index.html?category=design"><i class="fas fa-pencil-ruler"></i> Design</a></li>
+                        </ul>
+
+                    </div>
+                    
+                    <div class="sidebar-widget">
+                        <h3>Top Contributors</h3>
+                        <div class="contributors-list">
+                            <div class="contributor">
+                                <div class="contributor-avatar">
+                                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=50&q=80" alt="Marcus Rivera">
+                                </div>
+                                <div class="contributor-info">
+                                    <span class="contributor-name">Marcus Rivera</span>
+                                    <span class="contributor-badges">
+                                        <span class="badge badge-primary">Expert</span>
+                                    </span>
+                                </div>
+                                <span class="contributor-score">1.2k</span>
+                            </div>
+                            
+                            <div class="contributor">
+                                <div class="contributor-avatar">
+                                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80" alt="Sarah Chen">
+                                </div>
+                                <div class="contributor-info">
+                                    <span class="contributor-name">Sarah Chen</span>
+                                    <span class="contributor-badges">
+                                        <span class="badge badge-primary">Expert</span>
+                                    </span>
+                                </div>
+                                <span class="contributor-score">987</span>
+                            </div>
+                            
+                            <div class="contributor">
+                                <div class="contributor-avatar">
+                                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=50&q=80" alt="Alex Johnson">
+                                </div>
+                                <div class="contributor-info">
+                                    <span class="contributor-name">Alex Johnson</span>
+                                    <span class="contributor-badges">
+                                        <span class="badge badge-primary">Expert</span>
+                                    </span>
+                                </div>
+                                <span class="contributor-score">845</span>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+                
+                <!-- Main Content -->
+                <div class="community-main">
+                    <!-- Questions Header -->
+                    <div class="questions-header">
+                        <h2>Recent Questions</h2>
+                        <div class="questions-filter">
+                            <select id="sortQuestions">
+                                <option value="newest">Newest First</option>
+                                <option value="popular">Most Popular</option>
+                                <option value="unanswered">Unanswered</option>
+                            </select>
+                            <div class="view-options">
+                                <button class="view-option active" data-view="list">
+                                    <i class="fas fa-list"></i>
+                                </button>
+                                <button class="view-option" data-view="grid">
+                                    <i class="fas fa-th"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Questions List -->
+                    <div class="questions-list">
+                        <!-- Question 1 -->
+                        <div class="question-card">
+                            <div class="question-votes">
+                                <button class="vote-btn upvote">
+                                    <i class="fas fa-chevron-up"></i>
+                                </button>
+                                <span class="vote-count">24</span>
+                                <button class="vote-btn downvote">
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                            </div>
+                            
+                            <div class="question-content">
+                                <h3><a href="#">What's the best way to optimize blog posts for featured snippets?</a></h3>
+                                <p>I've been trying to get my content to appear in Google's featured snippets but haven't had much success. What specific strategies have worked for you?</p>
+                                
+                                <div class="question-meta">
+                                    <div class="question-tags">
+                                        <span class="tag">SEO</span>
+                                        <span class="tag">Google</span>
+                                        <span class="tag">Content Optimization</span>
+                                    </div>
+                                    <div class="question-info">
+                                        <span class="answers-count">
+                                            <i class="fas fa-comments"></i> 8 answers
+                                        </span>
+                                        <span class="question-date">
+                                            Asked 2 hours ago by <strong>JohnDoe</strong>
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Question 2 -->
+                        <div class="question-card">
+                            <div class="question-votes">
+                                <button class="vote-btn upvote">
+                                    <i class="fas fa-chevron-up"></i>
+                                </button>
+                                <span class="vote-count">15</span>
+                                <button class="vote-btn downvote">
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                            </div>
+                            
+                            <div class="question-content">
+                                <h3><a href="#">How much should I charge for sponsored blog posts?</a></h3>
+                                <p>I'm getting my first sponsorship offers for my lifestyle blog (10k monthly visitors). What's a reasonable rate to charge brands?</p>
+                                
+                                <div class="question-meta">
+                                    <div class="question-tags">
+                                        <span class="tag">Monetization</span>
+                                        <span class="tag">Sponsorships</span>
+                                        <span class="tag">Pricing</span>
+                                    </div>
+                                    <div class="question-info">
+                                        <span class="answers-count">
+                                            <i class="fas fa-comments"></i> 12 answers
+                                        </span>
+                                        <span class="question-date">
+                                            Asked 5 hours ago by <strong>CreativeWriter</strong>
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Question 3 -->
+                        <div class="question-card">
+                            <div class="question-votes">
+                                <button class="vote-btn upvote">
+                                    <i class="fas fa-chevron-up"></i>
+                                </button>
+                                <span class="vote-count">31</span>
+                                <button class="vote-btn downvote">
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                            </div>
+                            
+                            <div class="question-content">
+                                <h3><a href="#">Which AI writing tool gives the most human-like content?</a></h3>
+                                <p>I've tried several AI writing assistants, but the content often sounds robotic. Which tools have you found produce the most natural-sounding blog posts?</p>
+                                
+                                <div class="question-meta">
+                                    <div class="question-tags">
+                                        <span class="tag">AI Tools</span>
+                                        <span class="tag">Content Writing</span>
+                                        <span class="tag">Productivity</span>
+                                    </div>
+                                    <div class="question-info">
+                                        <span class="answers-count">
+                                            <i class="fas fa-comments"></i> 14 answers
+                                        </span>
+                                        <span class="question-date">
+                                            Asked yesterday by <strong>TechBlogger</strong>
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Question 4 -->
+                        <div class="question-card unanswered">
+                            <div class="question-votes">
+                                <button class="vote-btn upvote">
+                                    <i class="fas fa-chevron-up"></i>
+                                </button>
+                                <span class="vote-count">2</span>
+                                <button class="vote-btn downvote">
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                            </div>
+                            
+                            <div class="question-content">
+                                <h3><a href="#">How to handle negative comments on my blog?</a></h3>
+                                <p>I recently published a controversial opinion piece and the comments are getting pretty negative. What's the best way to handle this situation?</p>
+                                
+                                <div class="question-meta">
+                                    <div class="question-tags">
+                                        <span class="tag">Community</span>
+                                        <span class="tag">Moderation</span>
+                                        <span class="tag">Engagement</span>
+                                    </div>
+                                    <div class="question-info">
+                                        <span class="answers-count">
+                                            <i class="fas fa-comments"></i> 0 answers
+                                        </span>
+                                        <span class="question-date">
+                                            Asked 3 days ago by <strong>OpinionWriter</strong>
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Question 5 -->
+                        <div class="question-card">
+                            <div class="question-votes">
+                                <button class="vote-btn upvote">
+                                    <i class="fas fa-chevron-up"></i>
+                                </button>
+                                <span class="vote-count">42</span>
+                                <button class="vote-btn downvote">
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                            </div>
+                            
+                            <div class="question-content">
+                                <h3><a href="#">What's the ideal blog post length for SEO in 2024?</a></h3>
+                                <p>I've heard conflicting advice about optimal post length. Some say 1,500 words minimum, others say quality over quantity. What does the data show?</p>
+                                
+                                <div class="question-meta">
+                                    <div class="question-tags">
+                                        <span class="tag">SEO</span>
+                                        <span class="tag">Content Strategy</span>
+                                        <span class="tag">Best Practices</span>
+                                    </div>
+                                    <div class="question-info">
+                                        <span class="answers-count">
+                                            <i class="fas fa-comments"></i> 21 answers
+                                        </span>
+                                        <span class="question-date">
+                                            Asked 4 days ago by <strong>DataDrivenBlogger</strong>
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Load More -->
+                    <div class="load-more-container">
+                        <button class="btn btn-outline btn-block" id="loadMoreQuestions">
+                            <i class="fas fa-refresh"></i> Load More Questions
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Ask Question Modal -->
+    <div id="askQuestionModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Ask a Question</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="askQuestionForm">
+                    <div class="form-group">
+                        <label for="questionTitle">Question Title</label>
+                        <input type="text" id="questionTitle" placeholder="Be specific and descriptive" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="questionDetails">Details</label>
+                        <textarea id="questionDetails" placeholder="Provide all the details someone would need to answer your question" rows="6" required></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="questionTags">Tags</label>
+                        <input type="text" id="questionTags" placeholder="Add up to 5 tags (SEO, monetization, etc.)">
+                        <div class="tags-preview">
+                            <!-- Tags will appear here as user types -->
+                        </div>
+                    </div>
+                    
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-outline" id="cancelQuestion">Cancel</button>
+                        <button type="submit" class="btn btn-primary">Post Question</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>BlogMaster</h3>
+                    <p>Empowering creators to build successful blogs through expert guidance and community support.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Learn</h4>
+                    <ul>
+                        <li><a href="index.html">Getting Started</a></li>
+                        <li><a href="categories.html">All Categories</a></li>
+                        <li><a href="questions.html">Community Q&A</a></li>
+                        <li><a href="about.html">About BlogMaster</a></li>
+                        <li><a href="index.html#featured-posts">Latest Guides</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Community</h4>
+                    <ul>
+                        <li><a href="questions.html">Q&A Forum</a></li>
+                        <li><a href="index.html#trending-posts">Trending Posts</a></li>
+                        <li><a href="index.html">Blog Resources</a></li>
+                        <li><a href="about.html#team">Our Experts</a></li>
+                        <li><a href="questions.html">Ask Questions</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="index.html">Blog</a></li>
+                        <li><a href="index.html">Contact</a></li>
+                        <li><a href="index.html">Privacy</a></li>
+                        <li><a href="index.html">Terms</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 BlogMaster. All rights reserved. Built with ❤️ for creators worldwide.</p>
+            </div>
+        </div>
+    </footer>  
+
+    <!-- JavaScript -->
+    <script src="app.js"></script>
+    <script>
+// ---------------- Category Filtering ----------------
+
+// Get category from URL (?category=...)
+const params = new URLSearchParams(window.location.search);
+const category = params.get("category") || "all";
+
+// Select all posts (make sure they have data-category attributes)
+const posts = document.querySelectorAll(".post-card");
+
+posts.forEach(post => {
+    const postCategory = post.dataset.category; // e.g., data-category="seo"
+    if (category === "all" || postCategory === category) {
+        post.style.display = "block"; // show
+    } else {
+        post.style.display = "none"; // hide
+    }
+});
+
+// Optional: highlight active category link if you also display categories on index.html
+document.querySelectorAll(".category-list a").forEach(link => {
+    if (link.href.includes(`category=${category}`)) {
+        link.classList.add("active");
+    } else {
+        link.classList.remove("active");
+    }
+});
+</script>
+<script>
+// Simple modal toggle and question submission
+document.addEventListener('DOMContentLoaded', function() {
+    const askBtn = document.getElementById('askQuestionBtn');
+    const modal = document.getElementById('askQuestionModal');
+    const closeBtn = document.querySelector('.close-modal');
+    const cancelBtn = document.getElementById('cancelQuestion');
+    const questionForm = document.getElementById('askQuestionForm');
+    const questionsContainer = document.querySelector('.questions-list');
+
+    // Initialize questions from localStorage or use hardcoded ones
+    function initializeQuestions() {
+        const savedQuestions = localStorage.getItem('userQuestions');
+        const hardcodedQuestions = getHardcodedQuestions();
+        
+        if (savedQuestions) {
+            const userQuestions = JSON.parse(savedQuestions);
+            // Merge hardcoded and user questions, remove duplicates
+            const allQuestions = [...hardcodedQuestions, ...userQuestions];
+            displayAllQuestions(allQuestions);
+        } else {
+            displayAllQuestions(hardcodedQuestions);
+        }
+    }
+
+    function getHardcodedQuestions() {
+        return [
+            {
+                id: 1,
+                title: "What's the best way to optimize blog posts for featured snippets?",
+                content: "I've been trying to get my content to appear in Google's featured snippets but haven't had much success. What specific strategies have worked for you?",
+                category: "SEO",
+                date: "2 hours ago",
+                votes: 24,
+                answers: 8,
+                author: "JohnDoe",
+                tags: ["SEO", "Google", "Content Optimization"]
+            },
+            {
+                id: 2,
+                title: "How much should I charge for sponsored blog posts?",
+                content: "I'm getting my first sponsorship offers for my lifestyle blog (10k monthly visitors). What's a reasonable rate to charge brands?",
+                category: "Monetization",
+                date: "5 hours ago",
+                votes: 15,
+                answers: 12,
+                author: "CreativeWriter",
+                tags: ["Monetization", "Sponsorships", "Pricing"]
+            },
+            {
+                id: 3,
+                title: "Which AI writing tool gives the most human-like content?",
+                content: "I've tried several AI writing assistants, but the content often sounds robotic. Which tools have you found produce the most natural-sounding blog posts?",
+                category: "AI Tools",
+                date: "Yesterday",
+                votes: 31,
+                answers: 14,
+                author: "TechBlogger",
+                tags: ["AI Tools", "Content Writing", "Productivity"]
+            },
+            {
+                id: 4,
+                title: "How to handle negative comments on my blog?",
+                content: "I recently published a controversial opinion piece and the comments are getting pretty negative. What's the best way to handle this situation?",
+                category: "Community",
+                date: "3 days ago",
+                votes: 2,
+                answers: 0,
+                author: "OpinionWriter",
+                tags: ["Community", "Moderation", "Engagement"]
+            },
+            {
+                id: 5,
+                title: "What's the ideal blog post length for SEO in 2024?",
+                content: "I've heard conflicting advice about optimal post length. Some say 1,500 words minimum, others say quality over quantity. What does the data show?",
+                category: "SEO",
+                date: "4 days ago",
+                votes: 42,
+                answers: 21,
+                author: "DataDrivenBlogger",
+                tags: ["SEO", "Content Strategy", "Best Practices"]
+            }
+        ];
+    }
+
+    function displayAllQuestions(questions) {
+        if (!questionsContainer) return;
+
+        // Sort by date (newest first)
+        const sortedQuestions = [...questions].sort((a, b) => {
+            // For demo, we'll sort by ID in descending order (newer IDs first)
+            return b.id - a.id;
+        });
+
+        const questionsHTML = sortedQuestions.map(question => {
+            const isUnanswered = question.answers === 0;
+            const tagsHTML = question.tags.map(tag => `<span class="tag">${tag}</span>`).join('');
+            
+            return `
+            <div class="question-card ${isUnanswered ? 'unanswered' : ''}" data-id="${question.id}">
+                <div class="question-votes">
+                    <button class="vote-btn upvote" onclick="handleVote(${question.id}, 'up')">
+                        <i class="fas fa-chevron-up"></i>
+                    </button>
+                    <span class="vote-count">${question.votes}</span>
+                    <button class="vote-btn downvote" onclick="handleVote(${question.id}, 'down')">
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                </div>
+                
+                <div class="question-content">
+                    <h3><a href="javascript:void(0)" onclick="viewQuestion(${question.id})">${question.title}</a></h3>
+                    <p>${question.content}</p>
+                    
+                    <div class="question-meta">
+                        <div class="question-tags">
+                            ${tagsHTML}
+                        </div>
+                        <div class="question-info">
+                            <span class="answers-count">
+                                <i class="fas fa-comments"></i> ${question.answers} answers
+                            </span>
+                            <span class="question-date">
+                                Asked ${question.date} by <strong>${question.author}</strong>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            `;
+        }).join('');
+
+        questionsContainer.innerHTML = questionsHTML;
+    }
+
+    function saveUserQuestion(question) {
+        const savedQuestions = localStorage.getItem('userQuestions');
+        let userQuestions = [];
+        
+        if (savedQuestions) {
+            userQuestions = JSON.parse(savedQuestions);
+        }
+        
+        userQuestions.push(question);
+        localStorage.setItem('userQuestions', JSON.stringify(userQuestions));
+    }
+
+    // Modal functionality
+    if (askBtn && modal) {
+        askBtn.addEventListener('click', function() {
+            modal.style.display = 'block';
+        });
+    }
+
+    if (closeBtn && modal) {
+        closeBtn.addEventListener('click', function() {
+            modal.style.display = 'none';
+        });
+    }
+
+    if (cancelBtn && modal) {
+        cancelBtn.addEventListener('click', function() {
+            modal.style.display = 'none';
+        });
+    }
+
+    // Close when clicking outside
+    window.addEventListener('click', function(event) {
+        if (event.target === modal) {
+            modal.style.display = 'none';
+        }
+    });
+
+    // Question submission functionality
+    if (questionForm && questionsContainer) {
+        questionForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const title = document.getElementById('questionTitle').value.trim();
+            const details = document.getElementById('questionDetails').value.trim();
+            const tagsInput = document.getElementById('questionTags').value.trim();
+
+            if (!title || !details) {
+                alert('Please fill in all required fields.');
+                return;
+            }
+
+            // Parse tags
+            const tags = tagsInput ? tagsInput.split(',').map(tag => tag.trim()).filter(tag => tag) : ['General'];
+
+            // Create new question object
+            const newQuestion = {
+                id: Date.now(), // Use timestamp as unique ID
+                title: title,
+                content: details,
+                category: tags[0] || 'General',
+                date: 'Just now',
+                votes: 0,
+                answers: 0,
+                author: 'You',
+                tags: tags
+            };
+
+            // Save to localStorage
+            saveUserQuestion(newQuestion);
+
+            // Reload all questions (hardcoded + user questions)
+            initializeQuestions();
+
+            // Close modal and reset form
+            modal.style.display = 'none';
+            questionForm.reset();
+
+            alert('Question posted successfully!');
+        });
+    }
+
+    // Global functions
+    window.handleVote = function(questionId, type) {
+        // Update vote count logic here
+        alert(`Voted ${type} on question ${questionId}`);
+    };
+
+    window.viewQuestion = function(questionId) {
+        alert(`Viewing question ${questionId}`);
+    };
+
+    // Initialize on page load
+    initializeQuestions();
+});
+</script>
+<script> 
+    // Add this function to handle category filtering
+function filterQuestionsByCategory(category) {
+    const allQuestions = getAllQuestions(); // Get all questions (hardcoded + user)
+    
+    if (category === 'all' || !category) {
+        displayAllQuestions(allQuestions);
+        return;
+    }
+    
+    const filteredQuestions = allQuestions.filter(question => 
+        question.tags.some(tag => tag.toLowerCase().includes(category.toLowerCase())) ||
+        question.category.toLowerCase().includes(category.toLowerCase())
+    );
+    
+    displayAllQuestions(filteredQuestions);
+}
+
+function getAllQuestions() {
+    const savedQuestions = localStorage.getItem('userQuestions');
+    const hardcodedQuestions = getHardcodedQuestions();
+    
+    if (savedQuestions) {
+        const userQuestions = JSON.parse(savedQuestions);
+        return [...hardcodedQuestions, ...userQuestions];
+    } else {
+        return hardcodedQuestions;
+    }
+}
+
+// Update the initialize function to handle URL parameters
+function initializeQuestions() {
+    const urlParams = new URLSearchParams(window.location.search);
+    const category = urlParams.get('category');
+    
+    if (category) {
+        filterQuestionsByCategory(category);
+        // Update active link
+        document.querySelectorAll('.category-list a').forEach(link => {
+            link.classList.remove('active');
+            if (link.href.includes(`category=${category}`)) {
+                link.classList.add('active');
+            }
+        });
+    } else {
+        const allQuestions = getAllQuestions();
+        displayAllQuestions(allQuestions);
+    }
+}
+
+// Add click handlers for category links
+document.addEventListener('DOMContentLoaded', function() {
+    // ... your existing modal code ...
+    
+    // Add category link handlers
+    document.querySelectorAll('.category-list a').forEach(link => {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            const url = this.getAttribute('href');
+            window.location.href = url;
+        });
+    });
+    
+    // Initialize questions with category filtering
+    initializeQuestions();
+});
+</script>
+</body>
+</html>

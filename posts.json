@@ -1,0 +1,54 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "Getting Started with Web Development",
+      "content": "<p>Welcome to the world of web development! In this comprehensive guide, we'll explore the fundamental technologies that power the modern web.</p><h3>Core Technologies</h3><ul><li><strong>HTML</strong> - The structural foundation of every website</li><li><strong>CSS</strong> - Styling and visual presentation</li><li><strong>JavaScript</strong> - Interactive functionality and dynamic content</li></ul><p>Start with small projects and gradually build your skills through consistent practice.</p>",
+      "excerpt": "Begin your web development journey with this comprehensive guide to HTML, CSS, and JavaScript fundamentals.",
+      "author": "Sarah Chen",
+      "date": "2024-01-15",
+      "imageUrl": "https://images.unsplash.com/photo-1627398242454-45a1465c2479?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&h=300&q=80",
+      "tags": ["web development", "beginners", "html", "css"],
+      "category": "Technology",
+      "readTime": "5 min read",
+      "upvotes": 42,
+      "bookmarks": 18,
+      "views": 156
+    },
+    {
+      "id": 2,
+      "title": "Mastering Responsive Web Design",
+      "content": "<p>Responsive design is essential in today's multi-device world. Learn how to create websites that provide optimal viewing experiences across all screen sizes.</p><h3>Key Principles</h3><ul><li><strong>Mobile-First Approach</strong> - Design for smallest screens first</li><li><strong>Fluid Grids</strong> - Use relative units for flexible layouts</li><li><strong>Flexible Images</strong> - Ensure media scales appropriately</li><li><strong>Media Queries</strong> - Apply styles based on device characteristics</li></ul><p>Create seamless user experiences that adapt to any device.</p>",
+      "excerpt": "Learn responsive design techniques to create websites that work perfectly on all devices and screen sizes.",
+      "author": "Marcus Rodriguez",
+      "date": "2024-01-10",
+      "imageUrl": "https://images.unsplash.com/photo-1558655146-9f40138edfeb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&h=300&q=80",
+      "tags": ["responsive design", "css", "mobile", "ux"],
+      "category": "Design",
+      "readTime": "7 min read",
+      "upvotes": 38,
+      "bookmarks": 22,
+      "views": 203
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "postId": 1,
+      "question": "What's the best way to practice HTML for beginners?",
+      "author": "John Doe",
+      "date": "2024-01-16",
+      "upvotes": 8,
+      "answers": [
+        {
+          "id": 1,
+          "author": "Sarah Chen",
+          "date": "2024-01-16",
+          "content": "Start by building simple projects like a personal portfolio page or a blog layout. Use CodePen or JSFiddle to experiment quickly!",
+          "upvotes": 12,
+          "isAccepted": true
+        }
+      ]
+    }
+  ]
+}

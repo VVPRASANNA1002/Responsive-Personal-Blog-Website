@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlogMaster - Modern Blogging Platform</title>
+    <meta name="description" content="Master blogging with expert tips, tutorials, and community insights. Grow your audience and monetize your content.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <h1><a href="index.html">BlogMaster</a></h1>
+                </div>
+                
+                <nav class="nav">
+                    <button class="nav-toggle" aria-label="Toggle navigation">
+                        <span class="hamburger"></span>
+                    </button>
+                    <ul class="nav-menu">
+                        <li><a href="index.html" class="active"><i class="fas fa-home"></i> Home</a></li>
+                        <li><a href="categories.html"><i class="fas fa-tags"></i> Categories</a></li>
+                        <li><a href="questions.html"><i class="fas fa-comments"></i> Community</a></li>
+                        <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+                        
+                        <!-- Search -->
+                        <li class="nav-search">
+                            <div class="search-container">
+                                <input type="text" id="search-input" placeholder="Search posts...">
+                                <button id="search-btn"><i class="fas fa-search"></i></button>
+                            </div>
+                        </li>
+                        
+                        
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge badge-primary">🚀 Trending Now</span>
+                </div>
+                <h1>Master the Art of Modern Blogging</h1>
+                <p>Join 10,000+ creators learning to build successful blogs with AI tools, SEO strategies, and proven monetization techniques.</p>
+                
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">10K+</span>
+                        <span class="stat-label">Active Creators</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">Expert Guides</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">95%</span>
+                        <span class="stat-label">Success Rate</span>
+                    </div>
+                </div>
+
+                <div class="hero-buttons">
+                    <a href="#featured-posts" class="btn btn-primary btn-lg">
+                        <i class="fas fa-rocket"></i>
+                        Start Learning Free
+                    </a>
+                    <button class="btn btn-secondary btn-lg" id="watchDemo">
+                        <i class="fas fa-play-circle"></i>
+                        Watch Demo
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="categories-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Popular Topics</h2>
+                <a href="categories.html" class="btn-link">
+                    View All <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+            
+            <div class="categories-grid">
+                <div class="category-card" data-category="seo">
+                    <div class="category-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>SEO & Traffic</h3>
+                    <p>Master search engine optimization and drive organic traffic</p>
+                    <span class="post-count">124 Posts</span>
+                </div>
+                
+                <div class="category-card" data-category="monetization">
+                    <div class="category-icon">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <h3>Monetization</h3>
+                    <p>Turn your blog into a profitable business</p>
+                    <span class="post-count">89 Posts</span>
+                </div>
+                
+                <div class="category-card" data-category="content">
+                    <div class="category-icon">
+                        <i class="fas fa-pen-fancy"></i>
+                    </div>
+                    <h3>Content Writing</h3>
+                    <p>Create engaging content that converts readers</p>
+                    <span class="post-count">156 Posts</span>
+                </div>
+                
+                <div class="category-card" data-category="ai">
+                    <div class="category-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>AI Tools</h3>
+                    <p>Leverage artificial intelligence for blogging</p>
+                    <span class="post-count">67 Posts</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="container">
+            <!-- Trending Posts -->
+            <section class="trending-section">
+                <div class="section-header">
+                    <h2>🔥 Trending This Week</h2>
+                    <div class="view-options">
+                        <button class="view-option active" data-view="grid">
+                            <i class="fas fa-th"></i>
+                        </button>
+                        <button class="view-option" data-view="list">
+                            <i class="fas fa-list"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div id="trending-posts" class="posts-grid view-grid">
+                    <!-- Trending posts loaded dynamically -->
+                </div>
+            </section>
+
+            <!-- Featured Posts -->
+            <section id="featured-posts" class="featured-section">
+                <div class="section-header">
+                    <h2>📚 Latest Guides</h2>
+                    <div class="filter-buttons">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="beginner">Beginner</button>
+                        <button class="filter-btn" data-filter="advanced">Advanced</button>
+                        <button class="filter-btn" data-filter="case-study">Case Studies</button>
+                    </div>
+                </div>
+
+                <div id="posts-container" class="posts-grid">
+                    <!-- Posts loaded dynamically -->
+                </div>
+
+                <div class="load-more-container">
+                    <button id="load-more" class="btn btn-outline">
+                        <i class="fas fa-refresh"></i> Load More Posts
+                    </button>
+                </div>
+            </section>
+
+            <!-- Newsletter -->
+            <section class="newsletter-section">
+                <div class="newsletter-card">
+                    <div class="newsletter-content">
+                        <h3>🚀 Get Weekly Blogging Insights</h3>
+                        <p>Join 10,000+ subscribers receiving expert tips, case studies, and industry news every Friday.</p>
+                        <form class="newsletter-form" id="newsletterForm">
+                            <div class="input-group">
+                                <input type="email" placeholder="Enter your email" required>
+                                <button type="submit" class="btn btn-primary">
+                                    Subscribe <i class="fas fa-paper-plane"></i>
+                                </button>
+                            </div>
+                            <p class="newsletter-note">No spam. Unsubscribe anytime.</p>
+                        </form>
+                    </div>
+                    <div class="newsletter-graphic">
+                        <i class="fas fa-envelope-open-text"></i>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>BlogMaster</h3>
+                    <p>Empowering creators to build successful blogs through expert guidance and community support.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Learn</h4>
+                    <ul>
+                        <li><a href="index.html">Getting Started</a></li>
+                        <li><a href="categories.html">All Categories</a></li>
+                        <li><a href="questions.html">Community Q&A</a></li>
+                        <li><a href="about.html">About BlogMaster</a></li>
+                        <li><a href="index.html#featured-posts">Latest Guides</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Community</h4>
+                    <ul>
+                        <li><a href="questions.html">Q&A Forum</a></li>
+                        <li><a href="index.html#trending-posts">Trending Posts</a></li>
+                        <li><a href="index.html">Blog Resources</a></li>
+                        <li><a href="about.html#team">Our Experts</a></li>
+                        <li><a href="questions.html">Ask Questions</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="index.html">Blog</a></li>
+                        <li><a href="index.html">Contact</a></li>
+                        <li><a href="index.html">Privacy</a></li>
+                        <li><a href="index.html">Terms</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 BlogMaster. All rights reserved. Built with ❤️ for creators worldwide.</p>
+            </div>
+        </div>
+    </footer>   
+
+    <!-- Floating Action Buttons -->
+    <div class="floating-actions">
+        <button class="floating-btn primary" id="askQuestionBtn" title="Ask Question">
+            <i class="fas fa-question"></i>
+        </button>
+        <button class="floating-btn secondary" id="themeToggle" title="Toggle Theme">
+            <i class="fas fa-palette"></i>
+        </button>
+    </div>
+
+    <!-- Back to Top -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Modals -->
+    <div id="authModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Join BlogMaster Community</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <!-- Auth form would go here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="app.js"></script>
+    <script src="posts.js"></script>
+    <script src="search.js"></script>
+    <script src="auth.js"></script>
+</body>
+</html>

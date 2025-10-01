@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categories - BlogMaster</title>
+    <meta name="description" content="Browse all blog categories and topics on BlogMaster">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <h1><a href="index.html">BlogMaster</a></h1>
+                </div>
+                
+                <nav class="nav">
+                    <button class="nav-toggle" aria-label="Toggle navigation">
+                        <span class="hamburger"></span>
+                    </button>
+                    <ul class="nav-menu">
+                        <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                        <li><a href="categories.html" class="active"><i class="fas fa-tags"></i> Categories</a></li>
+                        <li><a href="questions.html"><i class="fas fa-comments"></i> Community</a></li>
+                        <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+                        
+                        <!-- Search -->
+                        <li class="nav-search">
+                            <div class="search-container">
+                                <input type="text" id="search-input" placeholder="Search posts...">
+                                <button id="search-btn"><i class="fas fa-search"></i></button>
+                            </div>
+                        </li>
+                        
+                        
+                       
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="page-hero-content">
+                <h1>All Categories</h1>
+                <p>Browse our complete collection of blogging topics and resources</p>
+                <div class="breadcrumb">
+                    <a href="index.html">Home</a> / <span>Categories</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Grid -->
+    <main class="main">
+        <div class="container">
+            <div class="categories-grid-full">
+                <div class="category-card-large" data-category="seo">
+                    <div class="category-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="category-content">
+                        <h3>SEO & Traffic</h3>
+                        <p>Master search engine optimization and drive organic traffic to your blog</p>
+                        <div class="category-stats">
+                            <span class="post-count">124 Posts</span>
+                            <span class="category-level">Beginner to Advanced</span>
+                        </div>
+                        <a href="index.html#featured-posts" class="btn btn-outline">Browse Posts</a>
+                    </div>
+                </div>
+                
+                <div class="category-card-large" data-category="monetization">
+                    <div class="category-icon">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <div class="category-content">
+                        <h3>Monetization</h3>
+                        <p>Turn your blog into a profitable business with proven strategies</p>
+                        <div class="category-stats">
+                            <span class="post-count">89 Posts</span>
+                            <span class="category-level">All Levels</span>
+                        </div>
+                        <a href="index.html#featured-posts" class="btn btn-outline">Browse Posts</a>
+                    </div>
+                </div>
+                
+                <div class="category-card-large" data-category="content">
+                    <div class="category-icon">
+                        <i class="fas fa-pen-fancy"></i>
+                    </div>
+                    <div class="category-content">
+                        <h3>Content Writing</h3>
+                        <p>Create engaging content that converts readers into loyal followers</p>
+                        <div class="category-stats">
+                            <span class="post-count">156 Posts</span>
+                            <span class="category-level">Beginner to Intermediate</span>
+                        </div>
+                        <a href="index.html#featured-posts" class="btn btn-outline">Browse Posts</a>
+                    </div>
+                </div>
+                
+                <div class="category-card-large" data-category="ai">
+                    <div class="category-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="category-content">
+                        <h3>AI Tools</h3>
+                        <p>Leverage artificial intelligence to enhance your blogging workflow</p>
+                        <div class="category-stats">
+                            <span class="post-count">67 Posts</span>
+                            <span class="category-level">All Levels</span>
+                        </div>
+                        <a href="index.html#featured-posts" class="btn btn-outline">Browse Posts</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>BlogMaster</h3>
+                    <p>Empowering creators to build successful blogs through expert guidance and community support.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Learn</h4>
+                    <ul>
+                        <li><a href="index.html">Getting Started</a></li>
+                        <li><a href="categories.html">All Categories</a></li>
+                        <li><a href="questions.html">Community Q&A</a></li>
+                        <li><a href="about.html">About BlogMaster</a></li>
+                        <li><a href="index.html#featured-posts">Latest Guides</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Community</h4>
+                    <ul>
+                        <li><a href="questions.html">Q&A Forum</a></li>
+                        <li><a href="index.html#trending-posts">Trending Posts</a></li>
+                        <li><a href="index.html">Blog Resources</a></li>
+                        <li><a href="about.html#team">Our Experts</a></li>
+                        <li><a href="questions.html">Ask Questions</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="index.html">Blog</a></li>
+                        <li><a href="index.html">Contact</a></li>
+                        <li><a href="index.html">Privacy</a></li>
+                        <li><a href="index.html">Terms</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 BlogMaster. All rights reserved. Built with ❤️ for creators worldwide.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>
